@@ -184,6 +184,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head> 
 
   <body id="{{ page_title | handle }}" class="{% if customer %}customer-logged-in {% endif %}template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}" >
+    <span class="checking"></span>
     {% if template contains 'index' %}  
     <h1 style="display: none">{{ page_title | split: '|' | first }}</h1>
     {% endif %}
