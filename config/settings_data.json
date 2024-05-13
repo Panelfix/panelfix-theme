@@ -877,7 +877,7 @@
           "background_image": "shopify:\/\/shop_images\/panel-sandwich-fachada.jpg",
           "overlay_opacity": 0,
           "btn_style": "none",
-          "btn_link": "shopify:\/\/pages\/contacto",
+          "btn_link": "shopify:\/\/pages\/contacto-2",
           "btn_text": "Más información"
         }
       },
@@ -972,15 +972,7 @@
       "1542241321829",
       "1642004531b60d0ebf",
       "b220bfa6-71eb-495c-83dd-ba2574a53cd1"
-    ],
-    "blocks": {
-      "4804304946286255945": {
-        "type": "shopify:\/\/apps\/avada-gdpr-ccpa-cookie-consent\/blocks\/app-embed\/deacc407-65bc-4a4e-84d9-f90e9e492cf3",
-        "disabled": false,
-        "settings": {
-        }
-      }
-    }
+    ]
   },
   "presets": {
     "Empire": {
