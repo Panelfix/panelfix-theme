@@ -1,0 +1,136 @@
+<table class="table table table-shopping-cart" id="cart-page-table">
+  <thead>
+    <tr>
+      <th>{{ 'cart.general.photo' | t }}</th>
+      <th>{{ 'cart.general.price' | t }}</th>
+      <th>{{ 'cart.general.quantity' | t }}</th>
+      <th>{{ 'cart.label.total' | t }}</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for item in cart.items %}
+      <tr class="cart-line-item line{{ forloop.index }}">
+        <td class="table-shopping-cart-img">
+          <a href="{{ item.url | within: collections.all }}">
+            <img class="cart__image" src="{{ item | img_url: '200x' }}" alt="{{ item.title | escape }}">
+          </a>
+          <div class="table-shopping-cart-item">
+            <a class="table-shopping-cart-item-title" href="{{ item.url }}">
+              {{ item.product.title | escape }}
+            </a>
+            {% unless item.variant.title contains 'Default' %}
+             <p class="table-shopping-cart-item-variant">{{ item.variant.title | escape }}</p>
+            {% endunless %}
+            <p class="table-shopping-cart-item-variant min_val_cust">Pedido mínimo:<span></span></p>
+            {% unless line_item.properties == empty %}
+            <ul class="propert_list" style="display:none;">
+              {% for property in item.properties %}
+              <li><span class="frst_value_prop">{{ property.first }}</span>:<span class="scnd_value_prop">{{ property.last }}</span></li>
+              {% endfor %}
+            </ul>
+            {% endunless %}
+            {%- if item.selling_plan_allocation -%}
+              <p>{{ item.selling_plan_allocation.selling_plan.name }}</p>
+            {%- endif -%}
+          </div>
+        </td>
+
+
+        <td class="cart__price-wrapper">
+          <p class="mobile-label-price">{{ 'cart.general.price' | t }}</p>
+           {% if item.original_price != item.final_price %}
+          <span  data-money="{{ item.original_price }}" class="money original_price">{{ item.original_price | money }}</span><br class="clearfix">
+         <span data-money="{{ item.final_price }}" class="money">{{ item.final_price | money }}</span>
+          {% else %}
+         <span data-money="{{ item.final_price }}" class="money">{{ item.final_price | money }}</span>
+          {% endif %}
+
+          {%- if item.line_level_discount_allocations != blank -%}
+          <ul class="order-discount order-discount--list order-discount--title order-discount--cart" aria-label="{{ 'customer.order.discount' | t }}">
+            {%- for discount_allocation in item.line_level_discount_allocations -%}
+            <li class="order-discount__item">
+              {%- render 'icon-saletag' -%}{{ discount_allocation.discount_application.title }} (-{{ discount_allocation.amount | money }})
+            </li>
+            {%- endfor -%}
+          </ul>
+          {%- endif -%}
+          <p class="cart-unit-price">
+            {% render 'unit-price', variant: item.variant %}
+          </p>
+        </td>
+        <td class="table-shopping-cart-qty">
+          <p class="mobile-label-quantity">{{ 'cart.general.quantity' | t }}</p>
+          <div class="table-shopping-qty product-item-caption-qty">
+            <button type="button" class="table-shopping-qty-minus">-</button>
+            <input class="cart__qty-input quantities" type="text" name="updates[]" id="updates_{{ item.key }}" data-id="{{ item.id }}" value="{{ item.quantity }}" pattern="[0-9]*">
+            <button type="button" class="table-shopping-qty-plus">+</button>
+          </div>
+          <div class="ajaxcart__errors text-center minimum_limit">no se puede agregar por debajo del mínimo</div>
+          <div class="ajaxcart__errors text-center ajaxcart__item__{{ item.id }}__errors">{{ 'cart.general.all_stock_in_cart' | t }}</div>
+        </td>
+        <td class="cart__price-wrapper cart-flex-item">
+          <p class="mobile-label-total">{{ 'cart.label.total' | t }}</p>
+            {%- if item.original_line_price != item.final_line_price -%}
+          <span data-money="{{ item.original_line_price }}" class="money table-shopping-cart-item-price-total original_price">{{ item.original_line_price | money }}</span><br class="clearfix">
+          <span data-money="{{ item.final_line_price }}" class="money table-shopping-cart-item-price-total">{{ item.final_line_price | money }}</span>
+          {% else %}
+          <span data-money="{{ item.final_line_price }}" class="money table-shopping-cart-item-price-total">{{ item.final_line_price | money }}</span>
+          {% endif %}
+
+
+        </td>
+        <td class="cart_remove">
+          <a class="table-shopping-remove cart-remove-btn" data-id="{{ item.id }}" href="javascript:void(0);"></a>
+        </td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% if template.name == 'cart' %}
+<script src="{{ 'jquery.js'  | asset_url }}"></script>
+<script>
+    
+  $(document).ready(function(){
+    console.log('cart page running');
+    $('.propert_list li').each(function(){
+     var frst_val_prop = $(this).find('.frst_value_prop').text();
+     var scnd_val_prop = $(this).find('.scnd_value_prop').text(); 
+      console.log('second-value',scnd_val_prop);
+      if(frst_val_prop == 'Pedido mínimo' && scnd_val_prop.length !== 0){  
+         $(this).closest('.propert_list').siblings('.min_val_cust').show();
+         var min_val = $(this).find('.scnd_value_prop').text();
+         var trgt_input = $(this).closest('.table-shopping-cart-img').siblings('.table-shopping-cart-qty').find('.cart__qty-input').addClass('asdf');
+         $(trgt_input).attr('min',min_val);
+         $(this).closest('.propert_list').siblings('.table-shopping-cart-item-variant.min_val_cust').find('span').text(min_val);
+         $(this).hide();
+      }else if(frst_val_prop == 'Pedido mínimo' && scnd_val_prop.length == ''){
+         $(this).closest('.propert_list').siblings('.min_val_cust').hide();
+//         $('.table-shopping-cart-item-variant.min_val_cust span').text(1);
+        $(this).hide();
+      } 
+      
+      if(frst_val_prop == 'Pedido máximo' && scnd_val_prop.length !== 0){
+        var currnt_input = $(this).closest('.table-shopping-cart-img').siblings('.table-shopping-cart-qty').find('.product-item-caption-qty input').attr('value');
+        var prsd_var = parseInt(currnt_input);
+        if(prsd_var > scnd_val_prop){
+          $(this).closest('.table-shopping-cart-img').siblings('.table-shopping-cart-qty').find('.product-item-caption-qty input').attr('value',scnd_val_prop)
+        }
+        
+         $(this).hide();
+         var max_val = $(this).find('.scnd_value_prop').text();
+         var trgt_input = $(this).closest('.table-shopping-cart-img').siblings('.table-shopping-cart-qty').find('.cart__qty-input').addClass('asdf');
+         $(trgt_input).attr('max',max_val);        
+      }else if(scnd_val_prop.length == 0){
+      $(this).hide();
+      }
+      
+    });  
+    
+  });
+</script>  
+{% endif %}
+<script>
+  
+
+</script>

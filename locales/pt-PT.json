@@ -1,0 +1,1532 @@
+{
+  "blogs": {
+    "article": {
+      "back_to_blog": "De volta para{{ title }}",
+      "by_author": "de{{ author }}",
+      "posted_in": "Publicado em",
+      "read_more": "ler mais",
+      "share": "Compartilhe este artigo",
+      "view_all": "Ver tudo",
+      "all_topics": "Todos os tópicos"
+    },
+    "comments": {
+      "comments_with_count": {
+        "one": "{{ count }} Comente",
+        "other": "{{ count }} comentários"
+      },
+      "email": "Correio eletrônico",
+      "message": "mensagem",
+      "moderated": "Observe que os comentários devem ser aprovados antes de serem publicados",
+      "name": "Nome",
+      "post": "Postar comentário",
+      "success": "Seu comentário foi compartilhado com sucesso! Obrigado!",
+      "success_moderated": "Seu comentário foi compartilhado com sucesso. Vamos publicá-lo em um momento, desde que nosso blog seja moderado.",
+      "title": "Deixe um comentário",
+      "comment": "Comentário"
+    },
+    "sidebar": {
+      "no_posts": "Adicione pelo menos uma postagem no blog para que as postagens apareçam aqui.",
+      "no_tags": "Adicione tags às postagens do seu blog para que elas apareçam aqui.",
+      "widget_recent_posts_title": "Ingressos populares",
+      "widget_tags_title": "Categorias"
+    }
+  },
+  "cart": {
+    "general": {
+      "add_order_notes": "Adicionar notas de pedido",
+      "all_stock_in_cart": "Todo o estoque disponível está no carrinho",
+      "cancel": "Cancelar",
+      "checkout": "Finalizar pedido",
+      "continue_browsing": "Continuar comprando",
+      "edit": "Editar",
+      "empty": "Seu carrinho está vazio no momento.",
+      "name": "Qualificação",
+      "note": "Instruções especiais para o vendedor",
+      "or_pay_with": "ou pague com",
+      "photo": "produtos",
+      "price": "Preço",
+      "quantity": "Quantidade",
+      "remove": "Retirar",
+      "savings": "Está salvando",
+      "shipping_at_checkout": "Custos de envio e descontos calculados no checkout",
+      "subtotal": "Subtotal",
+      "title": "Carrinho de compras",
+      "update": "Atualizar carrinho",
+      "view_cart": "Ver carrinho"
+    },
+    "label": {
+      "price": "Preço",
+      "product": "produtos",
+      "quantity": "Quantidade",
+      "total": "Total"
+    }
+  },
+  "collections": {
+    "filters": {
+      "all_tags": "Todos os produtos",
+      "filter_btn": "filtro de produto",
+      "title_tags": "Filtro"
+    },
+    "general": {
+      "items_with_count": {
+        "other": "{{ count }} artigos",
+        "one": "{{ count }} item"
+      },
+      "no_matches": "Desculpe, não há produtos que correspondam à sua pesquisa.",
+      "title": "Coleções",
+      "view_all": "Ver tudo",
+      "found_in": "encontrado em"
+    },
+    "sidebar": {
+      "everything": "tudo em",
+      "widget_collection_title": "Coleções",
+      "widget_sale_title": "À venda",
+      "widget_tags_title": "filtrado por",
+      "widget_vendors_title": "marcas",
+      "widget_menu_title": "Navegação"
+    },
+    "sorting": {
+      "az": "Alfabeticamente, AZ",
+      "best_selling": "Mais vendidos",
+      "date_ascending": "Data, antigo para novo",
+      "date_descending": "Data, novo para antigo",
+      "featured": "Destaque",
+      "price_ascending": "Preço, do menor para o maior",
+      "price_descending": "Preço, alto para baixo",
+      "title": "Ordem",
+      "za": "Alfabeticamente, ZA"
+    }
+  },
+  "contact": {
+    "form": {
+      "email": "Correio eletrônico",
+      "message": "mensagem",
+      "name": "Nome",
+      "phone": "Número de telefone",
+      "post_success": "Obrigado por nos contatar. Nós responderemos o mais breve possível.",
+      "submit": "Mandar"
+    }
+  },
+  "customer": {
+    "account": {
+      "details": "Detalhes da conta",
+      "return": "Voltar aos detalhes da conta",
+      "title": "Minha conta",
+      "view_addresses": "Veja as direções",
+      "welcome": "Receber",
+      "new_customer": "Novo cliente?"
+    },
+    "activate_account": {
+      "cancel": "Recusar convite",
+      "password": "Senha",
+      "password_confirm": "confirmar senha",
+      "submit": "Ativar conta",
+      "subtext": "Crie sua senha para ativar sua conta.",
+      "title": "Ativar conta"
+    },
+    "addresses": {
+      "add": "Adicionar Endereço",
+      "add_new": "Adicione um novo endereço",
+      "address1": "Direção 1",
+      "address2": "Endereço 2",
+      "cancel": "Cancelar",
+      "city": "Cidade",
+      "company": "Companhia",
+      "country": "País",
+      "default": "Por padrão",
+      "delete": "Retirar",
+      "delete_confirm": "Tem certeza de que deseja excluir este endereço?",
+      "edit": "Editar",
+      "edit_address": "Editar Endereço",
+      "first_name": "Nome",
+      "last_name": "Sobrenome",
+      "no_addresses": "No momento, não há endereços cadastrados.",
+      "phone": "telefone",
+      "province": "Província",
+      "set_default": "Definir como endereço padrão",
+      "title": "Seus endereços",
+      "update": "Endereço de atualização",
+      "zip": "Código postal"
+    },
+    "login": {
+      "email": "Correio eletrônico",
+      "forgot_password": "esqueceu sua senha?",
+      "guest_continue": "Continuar",
+      "guest_title": "Continue como convidado",
+      "password": "Senha",
+      "sign_in": "Check-in",
+      "title": "Enterokay"
+    },
+    "order": {
+      "cancelled": "Pedido cancelado em{{ date }}",
+      "cancelled_reason": "Razão:{{ reason }}",
+      "date": "Criado em{{ date }}",
+      "fulfilled_at": "Finalizado{{ date }}",
+      "fulfillment_status": "status de conclusão",
+      "payment_status": "Status do pagamento",
+      "price": "Preço",
+      "product": "produtos",
+      "quantity": "Quantidade",
+      "shipping": "Envio",
+      "shipping_address": "Endereço para envio",
+      "sku": "SKU",
+      "subtotal": "Subtotal",
+      "title": "Ordem{{ name }}",
+      "total": "Total",
+      "track_shipment": "Rastrear envio",
+      "billing_address": "Endereço de Cobrança",
+      "discount": "Desconto",
+      "tax": "Imposto"
+    },
+    "orders": {
+      "date": "Encontro",
+      "fulfillment_status": "status de conclusão",
+      "none": "Você ainda não fez um pedido.",
+      "order_number": "Ordem",
+      "payment_status": "Status do pagamento",
+      "title": "Histórico de pedidos",
+      "total": "Total"
+    },
+    "recover_password": {
+      "cancel": "Cancelar",
+      "email": "Correio eletrônico",
+      "submit": "Mandar",
+      "subtext": "Enviaremos um e-mail para redefinir sua senha.",
+      "success": "Enviamos um email com um link para atualizar sua senha.",
+      "title": "Redefina sua senha"
+    },
+    "register": {
+      "email": "Correio eletrônico",
+      "first_name": "Nome",
+      "have_account": "Ter uma conta?",
+      "last_name": "Sobrenome",
+      "password": "Senha",
+      "submit": "Crio",
+      "title": "Criar uma conta"
+    },
+    "reset_password": {
+      "password": "Senha",
+      "password_confirm": "confirmar senha",
+      "subtext": "Por favor, digite uma nova senha para{{ email }}",
+      "title": "Redefinir a senha da conta",
+      "submit": "Redefinir senha"
+    }
+  },
+  "date_formats": {
+    "month_day_year": "%d de %B, %Y"
+  },
+  "general": {
+    "404": {
+      "link": "Continue comprando",
+      "subtext": "A página que você solicitou não existe.",
+      "title": "404 Página Não Encontrada"
+    },
+    "accessibility": {
+      "close_modal": "Fechar (esc)",
+      "skip_to_content": "Vá diretamente para o conteúdo"
+    },
+    "breadcrumbs": {
+      "home": "casa"
+    },
+    "currency": {
+      "dropdown_label": "Moeda"
+    },
+    "filters": {
+      "show_less": "Mostre menos",
+      "show_more": "Ver mais"
+    },
+    "forms": {
+      "error": "Erro",
+      "error_field": "interior",
+      "error_the": "O",
+      "post_error": "Desculpe, parece que algo deu errado. Corrija o seguinte e envie novamente:"
+    },
+    "meta": {
+      "tags": "Marcado \"{{ tags }}\"",
+      "page": "Página {{ page }}"
+    },
+    "newsletter_form": {
+      "confirmation": "Obrigado por sua inscrição",
+      "email_placeholder": "endereço de email",
+      "newsletter_email": "Junte-se à nossa lista de endereços",
+      "submit": "Se inscrever",
+      "subscribe": "Se inscrever",
+      "subscribe_email": "E-mail"
+    },
+    "pagination": {
+      "current_page": "Página{{ current }} a partir de{{ total }}",
+      "next": "Segue",
+      "previous": "Antigo"
+    },
+    "password_page": {
+      "admin_link_html": "¿Você é o dono da loja <a href=\"/admin\" class=\"text-link\">Assine aqui</a>",
+      "login_form_heading": "Entre na loja usando senha",
+      "login_form_password_label": "Senha",
+      "login_form_password_placeholder": "Sua Senha",
+      "login_form_submit": "Enterokay",
+      "opening_soon": "Aberto em breve",
+      "powered_by_shopify_html": "Esta loja será alimentada por{{ shopify }}",
+      "signup_form_email_label": "Correio eletrônico",
+      "signup_form_success": "Enviaremos um e-mail antes de abrir!",
+      "spread_the_word": "espalhe a palavra",
+      "password_link": "Entrar usando senha"
+    },
+    "search": {
+      "no_results_html": "Sua busca por \"{{ terms }}\" não teve resultados.",
+      "no_results_performed_html": "Sua busca por \"{{terms}}\" não retornou nenhum resultado.",
+      "results_with_count": {
+        "one": "{{ count }} Resultado para \"{{ terms }}\"",
+        "other": "{{ count }} Resultados para \"{{ terms }}\""
+      },
+      "submit": "Pesquisa",
+      "title": "Pesquise nosso site",
+      "placeholder": "Procurar",
+      "close": "Fechar (esc)"
+    },
+    "social": {
+      "alt_text": {
+        "share_on_facebook": "Compartilhar no Facebook",
+        "share_on_google": "Compartilhar no Google+",
+        "share_on_pinterest": "Pin no Pinterest",
+        "share_on_twitter": "Tweet no Twitter"
+      },
+      "share_on_facebook": "Compartilhar",
+      "share_on_google": "Compartilhar",
+      "share_on_pinterest": "Faça pin",
+      "share_on_twitter": "Tuitar"
+    },
+    "language": {
+      "dropdown_label": "Linguagem"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "active": "Expira em{{ expiry }}",
+      "add_to_apple_wallet": "Adicionar ao Apple Wallet",
+      "expired": "expirou em{{ expiry }}",
+      "redeem_html": "Use este código na finalização da compra para resgatar seu{{ value }} cartão de presente",
+      "remaining_html": "{{ balance }} remanescente",
+      "shop_link": "Começar a comprar",
+      "title_html": "¡Aqui está o seu cartão-presente{{ value }} para{{ shop }}!",
+      "subtext": "Aqui está o seu vale-presente!",
+      "disabled": "Desabilitado",
+      "print": "Imprima este vale-presente"
+    }
+  },
+  "homepage": {
+    "onboarding": {
+      "blog_author": "Nome do autor",
+      "blog_excerpt": "Sua loja não publicou nenhuma postagem de blog. Um blog pode ser usado para falar sobre lançamentos de novos produtos, dicas ou outras notícias que você deseja compartilhar com seus clientes. Você pode verificar o blog de comércio eletrônico do Shopify para obter inspiração e dicas para sua própria loja e blog.",
+      "blog_title": "Título da sua publicação",
+      "collection_title": "Nome da sua coleção",
+      "no_content": "Esta seção não inclui nenhum conteúdo no momento. Adicione conteúdo a esta seção através da barra lateral.",
+      "no_page": "Nenhuma página especificada Você deve escolher uma página para o conteúdo a ser exibido aqui. Escolha sua página em Configurações de tema sob o título Página inicial.",
+      "product_compare_price": "19,99",
+      "product_description": "Este campo é usado para descrever os detalhes do seu produto. Informe os clientes sobre a aparência, percepção e estilo do seu produto. Inclua detalhes sobre a cor, materiais usados, tamanho e onde foi feito.",
+      "product_price": "9,99",
+      "product_title": "Nome do seu produto",
+      "product_type": "O tipo do seu produto",
+      "article_name": "Nome da entrada",
+      "article_category": "Categoria",
+      "article_excerpt": "Sua loja ainda não publicou nenhuma entrada. Um blog pode ser usado para discutir lançamentos de novos produtos, dicas ou outras novidades que você deseja compartilhar com os clientes. Você pode conferir o blog de comércio eletrônico do Shopify para obter inspiração e conselhos para sua própria loja e blog."
+    }
+  },
+  "layout": {
+    "cart": {
+      "items_count": {
+        "one": "Artigo",
+        "other": "artigos"
+      },
+      "title": "Carrinho"
+    },
+    "customer": {
+      "account": "Conta",
+      "create_account": "Criar uma conta",
+      "log_in": "Enterokay",
+      "log_out": "sair",
+      "new_customer": "Ainda não tem uma conta?"
+    },
+    "footer": {
+      "social_platform": "{{ name }} em{{ platform }}",
+      "theme_credits_html": "| <a href=\"http://www.shopify.com/?ref=mile-high-themes\" target=\"_blank\"> Shopify</a> tema por<a href = \"http: //www.milehighthemes. com \"target =\" _ blank \"> Temas de milha alta</a>"
+    },
+    "navigation": {
+      "collapse": "contrato",
+      "expand": "expandir",
+      "search": "Pesquisa",
+      "toggle": "expandir/recolher"
+    }
+  },
+  "pagefly": {
+    "products": {
+      "product": {
+        "regular_price": "Regular price",
+        "sold_out": "Sold out",
+        "unavailable": "Unavailable",
+        "on_sale": "Sale",
+        "quantity": "Quantity",
+        "add_to_cart": "Add to cart",
+        "back_to_collection": "Back to {{ title }}",
+        "view_details": "View details"
+      }
+    },
+    "article": {
+      "tags": "Tags:",
+      "all_topics": "All topics",
+      "by_author": "by {{ author }}",
+      "posted_in": "Posted in",
+      "read_more": "Read more",
+      "back_to_blog": "Back to {{ title }}"
+    },
+    "comments": {
+      "title": "Leave a comment",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "post": "Post comment",
+      "moderated": "Please note, comments must be approved before they are published",
+      "success_moderated": "Your comment was posted successfully. We will publish it in a little while, as our blog is moderated.",
+      "success": "Your comment was posted successfully! Thank you!",
+      "comments_with_count": {
+        "one": "{{ count }} comment",
+        "other": "{{ count }} comments"
+      }
+    },
+    "password_page": {
+      "login_form_message": "Enter store using password:",
+      "login_form_password_label": "Password",
+      "login_form_password_placeholder": "Your password",
+      "login_form_submit": "Enter",
+      "signup_form_email_label": "Email",
+      "signup_form_success": "We will send you an email right before we open!",
+      "password_link": "Enter using password"
+    }
+  },
+  "products": {
+    "product": {
+      "back_to_collection": "De volta para{{ title }}",
+      "on_sale": "Oferta",
+      "price_from": "A partir de",
+      "product_is_avalable": "Em estoque! Geralmente envio em 24 horas.",
+      "product_is_sold_out": "Sinto muito! Este produto está atualmente fora de estoque.",
+      "quantity": "Quantidade",
+      "quick_view": "Olhada rápida",
+      "quick_view_description": "Descrição",
+      "quick_view_details": "Detalhes completos do produto",
+      "regular_price": "Preço normal",
+      "sold_out": "Exausta",
+      "unavailable": "Não disponível",
+      "add_to_cart": "Adicionar ao carrinho",
+      "view_in_space": "Veja ao seu redor",
+      "view_in_space_label": "Veja o seu entorno, carregando o produto em uma janela de realidade aumentada"
+    }
+  },
+  "sections": {
+    "map": {
+      "address_error": "Não consigo encontrar esse endereço",
+      "address_no_results": "Nenhum resultado para esse endereço",
+      "auth_error_html": "Ocorreu um problema de autenticação com sua conta do Google Maps. Criar e ativar<a href=\"https://developers.google.com/maps/documentation/javascript/get-api-key\">API JavaScript</a> e<a href=\"https://developers.google.com/maps/documentation/geocoding/get-api-key\">API de geocodificação</a> permissão para seu aplicativo.",
+      "get_directions": "obter direções",
+      "address_query_limit_html": "O limite de uso da API do Google foi excedido. Considere atualizar para um <a href=\"https://developers.google.com/maps/premium/usage-limits\">plano Premium</a> ."
+    },
+    "slideshow": {
+      "close_video": "vídeo próximo",
+      "next_slide": "Próximo slide",
+      "pause_slideshow": "Pausar apresentação",
+      "play_slideshow": "Toque a apresentação",
+      "play_video": "reproduzir o vídeo",
+      "previous_slide": "Slide anterior"
+    }
+  },
+  "shopify": {
+    "addresses": {
+      "confirm": "Tem certeza de que deseja excluir este endereço?",
+      "county": "município",
+      "emirate": "Emirado",
+      "governorate": "Província",
+      "pincode": "Código postal",
+      "postal_code": "Código postal",
+      "postcode": "Código postal",
+      "prefecture": "Prefeitura",
+      "province": "Província",
+      "region": "Região",
+      "state": "Estado",
+      "state_and_territory": "Estado/Território",
+      "zip_code": "Código postal"
+    },
+    "attributes": {
+      "body": "mensagem",
+      "email": "Correio eletrônico",
+      "first_name": "Nome",
+      "last_name": "Sobrenome",
+      "password": "senha",
+      "password_confirmation": "ConfirmaÇão Da Senha"
+    },
+    "cart": {
+      "discounts_with_count": "Eles foram aplicados %{count} descontos"
+    },
+    "challenge": {
+      "error": "Sua resposta não foi correta, tente novamente.",
+      "message": "Para continuar, diga-nos que você não é um robô.",
+      "submit_button_text": "Mandar"
+    },
+    "checkout": {
+      "alternative_payment_method_banner": {
+        "express_checkout": "Pagamento expresso"
+      },
+      "alternative_payment_method": {
+        "button_html": "Compre com: %{method}",
+        "button_label": "Compre com: %{method}"
+      },
+      "apple_pay": {
+        "button_html": "Compre com %{logo}"
+      },
+      "change_currency": {
+        "card_provider_fx_charges_warning": "A operadora do seu cartão pode cobrar uma taxa de transação em %{currency_code}.",
+        "change_currency_link": "Mudar para %{currency_name}",
+        "credit_card_will_be_charged_html": "Será cobrado %{amount} para o seu cartão de crédito",
+        "currency_button_label": "%{currency} (%{currency_symbol})",
+        "currency_not_supported_by_shop": "A moeda que você selecionou não está mais disponível. Todos os preços estão agora em %{currency_code}.",
+        "payment_total_label": "Pagamento total"
+      },
+      "contact": {
+        "address1_label": "Direção",
+        "address2_label": "Casa, apartamento, etc. (opcional)",
+        "address_title": "Direção",
+        "city_label": "Cidade",
+        "civic_number_warning": "Adicione um número de endereço, se tiver",
+        "company_label": "Companhia",
+        "contact_method_title": "Informação de contato",
+        "country_code": "Código do país/região",
+        "country_label": "País/Região",
+        "county_label": "município",
+        "county_placeholder": "município",
+        "delivery_option_title": "Método de Entrega",
+        "email_label": "Correio eletrônico",
+        "email_or_phone_label": "Email ou número de celular",
+        "email_or_phone_placeholder": "Email ou número de celular",
+        "email_placeholder": "Correio eletrônico",
+        "emirate_label": "Emirado",
+        "emirate_placeholder": "Emirado",
+        "first_name_label": "Nome",
+        "governorate_label": "Província",
+        "governorate_placeholder": "Província",
+        "last_name_label": "Sobrenomes",
+        "new_address_label": "Use um novo endereço",
+        "optional_address2_label": "Casa, apartamento, etc. (opcional)",
+        "optional_company_label": "Companhia (opcional)",
+        "optional_first_name_label": "Nome (opcional)",
+        "optional_phone_label": "Telefone opcional)",
+        "phone_label": "telefone",
+        "phone_placeholder": "telefone",
+        "phone_tooltip": "Caso tenhamos que entrar em contato com você sobre seu pedido.",
+        "pincode_label": "Código de Identificação Pessoal",
+        "pincode_placeholder": "Código de Identificação Pessoal",
+        "postal_code_label": "Código postal",
+        "postal_code_placeholder": "Código postal",
+        "postcode_label": "Código postal",
+        "postcode_placeholder": "Código postal",
+        "prefecture_label": "Prefeitura",
+        "prefecture_placeholder": "Prefeitura",
+        "province_label": "Província/Estado",
+        "province_placeholder": "Província/Estado",
+        "region_label": "Região",
+        "region_none": "Nenhum selecionado",
+        "region_placeholder": "Região",
+        "shipping_address_title": "Endereço para envio",
+        "state_and_territory_label": "Estado/Território",
+        "state_and_territory_placeholder": "Estado/Território",
+        "state_label": "Estado",
+        "state_placeholder": "Estado",
+        "stored_addresses_label": "Endereços salvos",
+        "title": "em formação",
+        "zip_code_label": "Código postal",
+        "zip_code_placeholder": "Código postal"
+      },
+      "customer_account": {
+        "not_user_label": "¿Não és %{first_name}?",
+        "save_my_information_label": "Salve minhas informações e verifique mais rapidamente na próxima vez",
+        "sign_in_link_label": "Iniciar sessão",
+        "sign_out_link_label": "Sair"
+      },
+      "customer_payment_methods": {
+        "delete_customer_mandate": {
+          "generic_error": "Um erro ocorreu durante o processamento do seu pedido.",
+          "success_message": "Sua forma de pagamento foi excluída com sucesso."
+        },
+        "page_title": "Formas de pagamento",
+        "title": "Formas de pagamento",
+        "update_card_button_label": "cartão de atualização"
+      },
+      "delivery_options": {
+        "free_total_label": "Livre",
+        "pick_up": "Aposentadoria",
+        "pick_up_immediately": "Pronto para ser aposentado agora",
+        "pick_up_in_five_or_more_days": "Normalmente pronto em 5 dias ou mais",
+        "pick_up_in_four_hours": "Normalmente pronto em 4 horas",
+        "pick_up_in_one_hour": "Normalmente pronto em 1 hora",
+        "pick_up_in_twenty_four_hours": "Normalmente pronto em 24 horas",
+        "pick_up_in_two_hours": "Normalmente pronto em 2 horas",
+        "pick_up_in_two_to_four_days": "Normalmente pronto em 2 a 4 dias",
+        "pick_up_in_two_to_four_hours": "Pronto para retirada em 4 horas",
+        "pick_up_in_zero_to_two_hours": "Pronto para retirada em 2 horas",
+        "pick_up_locations": "Lugares de retiro",
+        "pick_up_next_day": "Pronto para retirada no dia seguinte",
+        "ship": "Mandar",
+        "shipping_address": "Endereço para envio"
+      },
+      "failed_payment": {
+        "page_title": "O pagamento não pôde ser processado",
+        "payment_not_processed_text": "Você não foi cobrado. Retorne ao seu carrinho para concluir a transação.",
+        "payment_not_processed_title": "Não foi possível processar seu pagamento",
+        "return_to_cart_button_label": "Voltar ao carrinho",
+        "title": "O pagamento não pôde ser processado"
+      },
+      "field_errors": {
+        "address_address1_blank": "Insira um endereço",
+        "address_address1_contains_html_tags": "O endereço 1 não pode conter tags HTML.",
+        "address_address1_too_long": "A primeira linha do endereço é muito longa (máximo de 255 caracteres)",
+        "address_address2_blank": "Insira um apartamento, suíte, etc.",
+        "address_address2_contains_html_tags": "O endereço 2 não pode conter tags HTML.",
+        "address_address2_too_long": "A segunda linha do endereço é muito longa (máximo de 255 caracteres)",
+        "address_city_blank": "Entrar na cidade",
+        "address_city_contains_html_tags": "A cidade não pode conter tags HTML.",
+        "address_city_too_long": "O nome da cidade é muito longo (máximo de 255 caracteres)",
+        "address_company_blank": "Insira o nome de uma empresa",
+        "address_company_contains_html_tags": "A empresa não pode conter tags HTML.",
+        "address_company_too_long": "O nome da empresa é muito longo (máximo de 255 caracteres)",
+        "address_country_blank": "Selecione um país/região",
+        "address_country_not_supported": "No momento, não enviamos para este país/região. Insira um novo endereço de entrega e tente novamente.",
+        "address_first_name_blank": "Insira o nome",
+        "address_first_name_contains_html_tags": "O nome não pode conter tags HTML.",
+        "address_first_name_too_long": "O nome é muito longo (máximo de 255 caracteres)",
+        "address_last_name_blank": "Insira um sobrenome",
+        "address_last_name_contains_html_tags": "O sobrenome não pode conter tags HTML.",
+        "address_last_name_too_long": "O sobrenome é muito longo (o máximo é 255 caracteres)",
+        "address_phone_blank": "Por favor insira um número de telefone válido",
+        "address_province_blank": "Selecione um estado ou província",
+        "address_zip_invalid_for_country": "Insira uma área ou código postal válido para %{country}",
+        "address_zip_invalid_for_country_and_province": "Insira uma área ou código postal válido para %{province}, %{country}",
+        "credit_card_expiry_invalid": "Por favor, insira uma data de validade do cartão válida",
+        "credit_card_month_invalid": "Insira um mês de validade do cartão válido",
+        "credit_card_name_blank": "Digite seu nome exatamente como aparece em seu cartão",
+        "credit_card_name_invalid": "Digite seu nome exatamente como aparece em seu cartão",
+        "credit_card_number_invalid": "Por favor, insira um número de cartão válido",
+        "credit_card_start_invalid": "Insira uma data de início do cartão válida",
+        "credit_card_start_month_invalid": "Insira um mês de início de cartão válido",
+        "credit_card_start_year_invalid": "Insira um ano de início de cartão válido",
+        "credit_card_verification_value_blank": "Digite o código de segurança (CVV) do seu cartão",
+        "credit_card_year_invalid": "Insira um ano de validade de cartão válido",
+        "email_invalid": "Entre com um email válido",
+        "email_or_phone_blank": "Insira um e-mail ou número de celular",
+        "email_or_phone_invalid": "Insira um e-mail ou número de celular válido",
+        "gift_card_currency_mismatch": "Para este pedido, apenas cartões-presente podem ser usados em %{checkout_currency}",
+        "gift_card_depleted": "Este vale-presente não tem saldo suficiente",
+        "gift_card_disabled": "Este vale-presente não está mais disponível",
+        "gift_card_expired": "Este vale-presente expirou",
+        "handle_email_invalid": "Entre com um email válido",
+        "handle_phone_invalid": "Por favor insira um número de telefone válido",
+        "payment_gateway_incompatible_with_multi_currency": "Para concluir o pagamento em sua moeda local, você precisa pagar com cartão de crédito.",
+        "payment_gateway_needs_paid_plan_error": "Esta forma de pagamento não está disponível na loja no momento",
+        "payment_gateway_not_in_test_mode": "não está configurado para pedidos de teste. Esta loja não pode aceitar pedidos ou pagamentos reais.",
+        "payment_gateway_unsupported_for_subscriptions": "Esta forma de pagamento não está disponível para pedidos de assinatura.",
+        "physical_gift_card_duplicate_code": "A linha do item do cartão-presente físico contém um código duplicado.",
+        "physical_gift_card_invalid_code": "O código do cartão-presente físico é inválido.",
+        "physical_gift_card_invalid_quantity": "As linhas de item de cartão-presente físico devem ter uma quantidade que corresponda ao número de códigos de cartão-presente.",
+        "reduction_code_code_not_found": "Insira um código de desconto ou cartão-presente válido",
+        "reduction_code_discount_not_found": "Insira um código de desconto válido",
+        "reduction_code_gift_card_code_invalid": "Insira um cartão-presente válido",
+        "reduction_code_gift_card_unusable": "Você não pode usar um cartão-presente para comprar outro cartão-presente",
+        "shipping_line_phone_blank": "Insira um número de telefone para usar este método de entrega",
+        "shipping_line_phone_invalid": "Insira um número de telefone válido para usar este método de entrega",
+        "sms_marketing_phone_invalid": "Por favor insira um número de telefone válido",
+        "tips_invalid_tip_amount": "Insira uma gorjeta não superior a %{amount}"
+      },
+      "general": {
+        "all_rights_reserved": "Todos os direitos reservados %{shop_name}",
+        "authenticate_purchase_button_label": "Autenticar pagamento",
+        "autocomplete_multi_item": "{{number}} Opções disponíveis",
+        "autocomplete_selection": "{{number}} a partir de{{total}}",
+        "autocomplete_single_item": "1 opção disponível",
+        "autocomplete_title": "Sugestões",
+        "back_to_cart": "Voltar ao carrinho",
+        "back_to_contact_information": "Voltar para a informação",
+        "back_to_payment_method": "Voltar para pagamento",
+        "back_to_shipping_method": "Voltar para remessas",
+        "breadcrumb": "Rota de navegação",
+        "checkout_context": {
+          "step_one": "%{shop_name} - Caixa registradora"
+        },
+        "choose_billing_address": "Selecione um endereço de cobrança",
+        "choose_payment_method": "Selecione um método de pagamento",
+        "choose_shipping_method": "Selecione um método de envio",
+        "close_modal_label": "Fechar",
+        "close_notice_label": "Fechar",
+        "complete_purchase_button_label": "Finalize o pedido",
+        "contact_us_html": "Contacte-nos para mais informações",
+        "continue_button_label": "Continuar",
+        "continue_to_payment_method": "Continue com o pagamento",
+        "continue_to_review": "Revise o pedido",
+        "continue_to_shipping_method": "Continue com as remessas",
+        "edit_link_label": "Editar",
+        "error_page_title": "Erro",
+        "expand_notice_label": "Ver mais",
+        "forwarding_indicator": {
+          "external": "Abra o site externo.",
+          "external_and_new_window": "Abra o site externo externo em uma nova janela.",
+          "new_window": "Abre em uma nova janela."
+        },
+        "page_title": "Tela de pagamento",
+        "pay_now_button_label": "Pagar agora",
+        "print_policies_link_label": "Imprimir",
+        "skip_to_content": "Vá diretamente para o conteúdo",
+        "tooltip_accessibility_label": "Mais informação"
+      },
+      "localized_fields": {
+        "additional_information": {
+          "title": "Informação adicional"
+        }
+      },
+      "marketing": {
+        "accept_marketing_checkbox_label": "Envie-me novidades e ofertas por e-mail",
+        "accept_sms_checkbox_label": "Envie-me novidades e ofertas por SMS",
+        "pending_accept_marketing_checkbox_label": "Verifique seu e-mail e confirme sua assinatura de novidades e ofertas",
+        "sms": {
+          "disclaimer": {
+            "description_html": "Ao se inscrever via SMS, você concorda em receber mensagens de marketing automatizadas recorrentes no número de telefone fornecido, incluindo lembretes de carrinho. O consentimento não é uma condição de compra. Responda STOP para cancelar a inscrição. Responda AJUDA para obter ajuda. A frequência das mensagens varia. Podem ser aplicadas taxas de dados e mensagens. Veja nosso %{privacy_policy_link} e nosso%{terms_of_service_link}.",
+            "description_html_transactional": "Enviaremos um recibo de pedido e atualizações regulares de envio por mensagem de texto. Responda STOP para cancelar a inscrição. Responda AJUDA para obter ajuda. A frequência das mensagens varia. Podem ser aplicadas taxas de dados e mensagens. Revise nossa Política de Privacidade e Termos de Serviço.",
+            "privacy_policy": "Política de privacidade",
+            "terms_of_service": "Termos de serviço"
+          }
+        },
+        "unsubscribe": {
+          "description": "Você não receberá mais nenhum lembrete de nossas cestas de compras.",
+          "title": "Você cancelou sua assinatura"
+        }
+      },
+      "open_graph_meta_tag": {
+        "title_with_products": {
+          "one": "Comprar %{product_name} e %{count} item mais",
+          "other": "Comprar %{product_name} e %{count} mais itens",
+          "zero": "Comprar %{product_name}"
+        }
+      },
+      "order_payment_collection": {
+        "additional_payment_requested": "% de pagamento é necessário{total_outstanding}",
+        "changes_summary": {
+          "added": {
+            "other": "%{count} agregar"
+          },
+          "subtracted": "%{count} removido"
+        },
+        "checkout_review_and_pay": "Seu pedido %{order_name} Tem atualizado. Revise essas alterações e pague para confirmar seu pedido.",
+        "custom_line_item_description": "Valor a pagar pelo pedido %{order_name}",
+        "order_updated_on": "Seu pedido foi atualizado em %{last_edited_at}."
+      },
+      "order_summary": {
+        "applied_discount_message": "%{amount} foram reduzidos do preço total",
+        "applied_free_shipping_discount_label": "Aplicado",
+        "apply_discount_button_label": "Postulado",
+        "cart_does_not_meet_discount_requirements_notice": "Código de desconto<strong style=\"text-transform:uppercase\">%{code}</strong> não é válido para os itens do seu carrinho",
+        "confirmation_number_label": "Confirmação N%%{confirmation_number}",
+        "customer_already_used_once_per_customer_discount_notice": "Código de desconto<strong style=\"text-transform:uppercase\">%{code}</strong> já foi usado",
+        "customer_does_not_meet_discount_requirements_notice": "Código de desconto<strong style=\"text-transform:uppercase\">%{code}</strong> não está disponível para você agora",
+        "description_label": "Descrição",
+        "discount_and_gift_card_savings_notice": "Depois do %{discount_amount} desconto e %{gift_card_amount} em cartões de presente",
+        "discount_has_been_applied": "O desconto foi aplicado",
+        "discount_has_been_removed": "O desconto foi removido",
+        "discount_label": "Código de desconto",
+        "discount_requires_customer_notice": "Insira suas informações de envio para aplicar o código de desconto<strong style=\"text-transform:uppercase\">%{code}</strong>",
+        "discount_savings_notice": "Depois do %{discount_amount} de desconto",
+        "discount_title": "Desconto",
+        "estimated_taxes_finalization_tooltip_content": "O valor exato dos impostos e o total final serão confirmados por e-mail ou mensagem de texto após a realização do pedido.",
+        "estimated_taxes_label": "Impostos estimados",
+        "estimated_tax_label": "Imposto estimado",
+        "expand_order_summary": "Mostrar resumo do pedido",
+        "free_shipping_discount_label": "Envio grátis",
+        "free_total_label": "Livre",
+        "gift_card_and_discount_label": "Vale-presente ou código de desconto",
+        "gift_card_and_discount_placeholder": "Vale-presente ou código de desconto",
+        "gift_card_ending": "Vale-presente terminando em %{last_characters}",
+        "gift_card_has_been_applied": "O vale-presente foi aplicado",
+        "gift_card_has_been_removed": "O vale-presente foi removido",
+        "gift_card_label": "Cartão de presente",
+        "gift_card_savings_notice": "Depois de %{gift_card_amount} em cartões de presente",
+        "gift_card_subscriptions_notice": "Os vales-presente só serão aplicados ao seu primeiro pagamento",
+        "gift_card_title": "Cartão de presente",
+        "higher_value_discount_already_applied": "Um valor de desconto maior já foi aplicado.",
+        "multiple_shipping_lines_label": "envio total",
+        "order_name_label": "Ordem %{name}",
+        "order_total_updated_label": "Total atualizado",
+        "original_price": "Preço original",
+        "paid_label": "Pago",
+        "partial_total_label": "Total",
+        "payment_due_label": "Pendente de pagamento",
+        "pickup_label": "Aposentadoria",
+        "price_label": "Preço",
+        "product_change_label": "mudança",
+        "product_image_label": "Imagem do Produto",
+        "quantity_label": "Quantidade",
+        "recurring_total_label": "Total recorrente",
+        "recurring_total_tooltip": "Não inclui frete, impostos, taxas ou descontos aplicáveis.",
+        "remove_discount_label": "Remover desconto",
+        "remove_gift_card_label": "Excluir vale-presente",
+        "sale_price": "Preço de oferta",
+        "scroll_order_summary": "Role para ver mais artigos",
+        "shipping_information_does_not_meet_discount_requirements_notice": "Código de desconto<strong style=\"text-transform:uppercase\">%{code}</strong> não está disponível para o seu endereço de entrega",
+        "shipping_label": "Remessa",
+        "shipping_pending_message": "Não disponível ainda",
+        "shipping_pending_value": "-",
+        "shipping_policy_link": "Custos de remessa",
+        "shopping_cart_label": "Carrinho",
+        "subtotal_label": "Subtotal",
+        "taxes_label": "Impostos",
+        "tip_label": "Dica",
+        "title": "Resumo do pedido",
+        "total_already_paid_label": "Já pago",
+        "total_label": "Total",
+        "total_outstanding_label": "Valor à pagar",
+        "total_updated_label": "Preço total atualizado:",
+        "unit_price": {
+          "content_html": "%{price}%{accessible_separator}%{per_unit}"
+        },
+        "vat_label_html": "Inclui %{amount} de impostos"
+      },
+      "payment": {
+        "account_connected": "conta conectada",
+        "amazon_payments_abandoned_mfa_challenge": "Seu pagamento não pôde ser concluído. Tente uma forma de pagamento diferente ou entre em contato com seu banco ou emissor do cartão.",
+        "amazon_payments_could_not_enqueue_authorize": "Ocorreu um erro ao processar o seu pagamento. Tente novamente ou use um método de pagamento diferente.",
+        "amazon_payments_failed_mfa_challenge": "O método de pagamento selecionado não pôde ser usado. Selecione um método diferente ou entre em contato com seu banco ou emissor do cartão.",
+        "amazon_payments_label": "Amazon Pay",
+        "amazon_payments_login_hint": "Você deve acessar fazendo login na Amazon.",
+        "amazon_payments_logout": "Sair da Amazon Pay",
+        "amount_left_to_pay_label": "Pagamento pendente:",
+        "apple": {
+          "connect": "Clique para conectar sua conta Apple Pay",
+          "email_connected": "Conta conectada:",
+          "not_available": "O Apple Pay não está disponível neste navegador. Para conectar sua conta Apple Pay, você precisará usar o Safari em um dispositivo Apple."
+        },
+        "apple_pay_payment_error": "Seu pagamento não pôde ser concluído. Tente novamente ou use outra forma de pagamento.",
+        "apply_gift_card_button_label": "Usar",
+        "bancontact_label": "Bancontact",
+        "bank_picker_label": "Banco",
+        "billing_address_associated_with_mandate": "Use um endereço associado a uma forma de pagamento",
+        "billing_address_associated_with_mandate_info": "Se você quiser alterar seu endereço de cobrança, exclua e insira novamente os detalhes do seu cartão de crédito",
+        "billing_address_description": "Selecione o endereço que corresponde ao seu cartão ou método de pagamento.",
+        "billing_address_description_no_shipping_address": "Insira o endereço que corresponde ao seu cartão ou método de pagamento.",
+        "billing_address_not_supported_for_payment_method_error": "Este método de pagamento não está disponível para seu endereço de cobrança e moeda. Experimente outra forma de pagamento.",
+        "billing_address_title": "endereço de cobrança",
+        "card_change_label": "mudança",
+        "card_expiration_month_label": "Mês de validade",
+        "card_expiration_year_label": "Ano de expiração",
+        "card_expired": "atrasado",
+        "card_expiry_date_explanation": "Data de validade do cartão no formato:mês, mês, ano, ano",
+        "card_expiry_label": "Data de vencimento (MM/AA)",
+        "card_expiry_placeholder": "Data de vencimento (MM/AA)",
+        "card_fields_container_prefix": "Imagem para o campo:",
+        "card_fields_unavailable_html": {
+          "one": "Pagamentos com cartão de débito e crédito não estão disponíveis no momento.<br><a href=\"%{current_url}\">atualizar esta página</a> ou tente novamente mais tarde.",
+          "other": "Pagamentos com cartão de débito e crédito não estão disponíveis no momento.<br><a href=\"%{current_url}\">atualizar esta página</a> ou tente usar uma forma de pagamento diferente."
+        },
+        "card_information_notice": "Todas as transações são seguras e criptografadas. As informações do cartão de crédito nunca são armazenadas.",
+        "card_issue_number_label": "Número da expedição",
+        "card_issue_number_placeholder": "Número da expedição",
+        "card_number_label": "Número de cartão",
+        "card_number_placeholder": "Número de cartão",
+        "card_pay_with": "Pagar com:",
+        "card_security_notice": "Todas as transações são seguras e criptografadas.",
+        "card_security_vault_notice": "Precisamos de suas informações para pagamentos futuros. Todas as transações são seguras e criptografadas.",
+        "card_start_label": "Iniciar (MM/AA)",
+        "card_start_placeholder": "Iniciar (MM/AA)",
+        "card_update_label": "cartão de atualização",
+        "card_verification_confirm": "Para fins de verificação, insira o código de segurança do seu cartão.",
+        "card_verification_value_explanation": "Código de segurança de 3 dígitos normalmente localizado no verso do cartão. Os cartões American Express têm um código de 4 dígitos localizado na frente.",
+        "card_verification_value_explanation_amex": "Código de segurança de 4 dígitos na frente do seu cartão",
+        "card_verification_value_explanation_other": "Código de segurança de 3 dígitos no verso do seu cartão",
+        "card_verification_value_label": "Código de segurança",
+        "card_verification_value_placeholder": "Código de segurança",
+        "change_currency_section_description": "Selecione uma opção de moeda",
+        "credit_card_start_month": "Mês de início",
+        "credit_card_start_year": "Ano inicial",
+        "credit_card_vaulting_sign_in_banner_button_label": "Iniciar sessão",
+        "credit_card_vaulting_sign_in_banner_info": "Faça login ou crie uma conta para salvar seu cartão de crédito para compras futuras.",
+        "credit_card_vaulting_sign_in_banner_title": "Salve seu cartão de crédito",
+        "delete_customer_mandate_modal_body": "Essa ação não pode ser desfeita.",
+        "delete_customer_mandate_modal_cancel": "Cancelar",
+        "delete_customer_mandate_modal_confirm": "Retirar",
+        "detected_card_brand": "Marca do cartão detectada:{brand}",
+        "different_billing_address_label": "Use um endereço de cobrança diferente",
+        "different_credit_card_label": "Use um cartão de crédito diferente",
+        "ends_with_label": "acabando %{last_digits}",
+        "eps_label": "eps-Überweisung",
+        "expiry_long": "(Vencimento %{month}/%{year})",
+        "expiry_short": "(Expiração: %{month}/%{year})",
+        "free_order_notice_html": "seu pedido é <strong>gratuito</strong> . Nenhum pagamento é necessário.",
+        "ftd_vault_credit_card_label": "Salve este cartão de crédito na minha conta para pagar mais rápido",
+        "generic_incorrect_card_info": "Não foi possível verificar seus detalhes de pagamento. Verifique os detalhes do seu cartão e tente novamente.",
+        "gift_card_balance_label": "Saldo:",
+        "gift_card_code_label": "Código do cartão-presente",
+        "ideal_label": "ideal",
+        "klarna_pay_later_label": "Pague em 30 dias com Klarna",
+        "klarna_pay_now_label": "Pague agora com Klarna",
+        "masked_digits_label": "•••• %{last_digits}",
+        "missing_credit_card_error": "Insira os detalhes do seu cartão para completar o pagamento",
+        "name_on_card_label": "Nome do titular conforme aparece no cartão",
+        "name_on_card_placeholder": "nome do titular",
+        "no_js_credit_card_fields_redirect_hint": "Você será redirecionado para adicionar suas informações de pagamento.",
+        "no_method_error": "Esta loja não pode aceitar pagamentos no momento.",
+        "no_real_orders_dev_store": "Esta loja não pode aceitar pedidos ou pagamentos reais.",
+        "no_taxes_banner_content": "Os impostos não serão cobrados neste pedido. Depois de ter recolhido o pagamento, os impostos não podem mais ser adicionados.",
+        "offsite_gateway_redirect_hint": "Após clicar em %%{button_label}”, você será redirecionado para %{gateway_label} para concluir sua compra com segurança.",
+        "offsite_gateway_redirect_hint_multi_currency_html": "%{gateway_label} No geral %{total_shop_price}",
+        "order_covered_by_gift_cards_notice": {
+          "one": "O custo do seu pedido é coberto pelo cartão-presente.",
+          "other": "O custo do seu pedido é coberto pelos cartões-presente."
+        },
+        "pay_with_payment_method": "Pagar com %{payment_method}",
+        "saved_by_payment_method": "Salvo com %{payment_method}",
+        "sofort_label": "Sofort",
+        "subscription_agreement_label": "Reconheço que estou aceitando uma assinatura. Será renovado ao preço e com a frequência indicada até terminar ou %{cancelled}.",
+        "subscription_agreement_label_html": "Reconheço que estou aceitando uma assinatura. Renovar-se-á ao preço e com a frequência indicada até terminar ou<a class=\"link--small\" data-modal=\"true\" data-title-text=\"%{subscription_policy}\" href=\"%{policy_href}\">cancelar</a>.",
+        "subscription_card_update_agreement_label": "Alterar sua forma de pagamento atualizará sua assinatura e pagamentos recorrentes no futuro.",
+        "supported_card_brands_more_label": "e mais…",
+        "taxes_not_included": "Impostos não incluídos",
+        "technical_error": "Os pagamentos não podem ser processados neste momento devido a um problema técnico. Tente novamente em alguns minutos.",
+        "title": "Forma de pagamento"
+      },
+      "payment_errors": {
+        "credit_card_processing": "Seu pagamento não pode ser processado por motivos técnicos. Tente novamente em alguns minutos ou use outra forma de pagamento.",
+        "fraud_payment_errors": {
+          "address_mismatch": "O endereço e o código postal não coincidem.",
+          "cannot_process": "Esta transação não pode ser processada.",
+          "card_declined": "Seu cartão foi recusado",
+          "no_match": "Não há correspondência",
+          "transaction_declined": "Esta transação foi negada"
+        },
+        "generic_error": "Ocorreu um erro ao processar o seu pagamento. Tente novamente ou use um método de pagamento diferente.",
+        "insufficient_funds": "Seu pagamento foi recusado devido a saldo insuficiente. Tente novamente ou use outra forma de pagamento.",
+        "order_total_changed": "Não foi possível processar seu pagamento porque o total do seu pedido foi alterado. Verifique o total do seu pedido e tente novamente.",
+        "pay_later_failed": "Ocorreu um erro ao processar seu pagamento com Pay em 30 dias. Selecione outro método de pagamento e tente novamente.",
+        "payment_processing": "Seu pagamento não pode ser processado por motivos técnicos. Tente novamente ou use um método de pagamento diferente.",
+        "payment_processing_no_retry": "Seu pagamento não pode ser processado por motivos técnicos. Experimente outra forma de pagamento.",
+        "paypal_zero_amount": "Você não pode usar o PayPal para % de pedidos{amount}. Confirme seu pedido e continue com o processo de pagamento sem PayPal.",
+        "rejected_transaction": "Seu pagamento foi recusado. Tente novamente ou use um método de pagamento diferente.",
+        "subscription_agreement_blank": "Para comprar uma assinatura, você deve salvar seus detalhes de pagamento. Para continuar, confirme que concorda ou remova os itens de assinatura de seu pedido.",
+        "three_d_secure_failed": "Não foi possível verificar seu pagamento. Tente novamente ou use um método de pagamento diferente.",
+        "three_d_secure_failed_duplicate": "A autenticação 3D Secure do cartão de crédito falhou porque outra autenticação já está em andamento."
+      },
+      "payment_gateway": {
+        "bank_deposit_label": "Depósito bancário",
+        "cash_on_delivery_label": "Pagamento contra entrega",
+        "credit_card_label": "Cartão de crédito",
+        "money_order_label": "Ordem de pagamento"
+      },
+      "payment_summary": {
+        "credit_card_expires_on_notice": "Expira %{month}/%{year}",
+        "express_payment_gateway_label": "Expressar",
+        "gift_card_current_balance_notice": "Saldo atual %{amount}",
+        "manual_payment_gateway_label": "Manual"
+      },
+      "paypal": {
+        "button_html": "Pagar com %{logo}"
+      },
+      "post_purchase": {
+        "components": {
+          "close": "Fechar",
+          "expand": "Ver mais",
+          "processing": "Em processamento...",
+          "submit": "Mandar"
+        },
+        "escape_action": "Ver confirmação do pedido ›",
+        "escape_confirmation": "Você pagou pelo seu pedido.",
+        "page_title": "Depois das compras",
+        "title": "Depois das compras"
+      },
+      "processing": {
+        "complete_your_purchase_title": "Conclua sua compra.",
+        "complete_your_purchase_title_error": "Corrija suas informações de pagamento",
+        "continue_to_payment_gateway_button_label": "Continue com o pagamento",
+        "continue_to_payment_gateway_button_label_error": "Atualize suas informações de pagamento",
+        "continue_to_payment_gateway_notice": "Continue na tela de pagamento para adicionar suas informações de pagamento.",
+        "continue_to_payment_gateway_notice_error": "Não foi possível verificar suas informações de pagamento.",
+        "page_title": "Processamento de pedido",
+        "redirecting_notice": "Por favor, aguarde enquanto redirecionamos você.",
+        "redirecting_page_title": "Redirecionando ...",
+        "redirecting_title": "Redirecionando ...",
+        "title": "Processamento de pedido",
+        "wait": {
+          "medium": {
+            "one": "Seu pedido está sendo processado. O tempo de espera estimado é %{count} minuto.",
+            "other": "Sua solicitação está sendo processada. O tempo de espera estimado é %{count} minutos."
+          },
+          "no_auto_refresh_html": "Se você não for redirecionado automaticamente, %{link}.",
+          "refresh_this_page": "recarregar esta página",
+          "short": "Sua solicitação está sendo processada."
+        },
+        "your_order_has_been_received_title": "Obrigado pelo seu pedido",
+        "you_will_not_be_charged": "Você ainda não será cobrado",
+        "you_will_receive_confirmation": "Estamos recebendo muitos pedidos no momento. Você deve receber a confirmação por e-mail ou mensagem de texto em breve. Se você não receber em uma hora, entre em contato conosco."
+      },
+      "remember_me": {
+        "description_html": "Na próxima vez que você fizer compras nesta ou em outra loja com o Shopify, receberá um código por mensagem de texto para fazer pagamentos seguros com o Shop Pay.",
+        "errors": {
+          "optin": "Shop Pay não está disponível"
+        },
+        "installments": {
+          "paid_in_installments": "Parcelado com Shop Pay.",
+          "view_schedule": "Veja a programação"
+        },
+        "label": "Salve minhas informações para pagamentos mais rápidos",
+        "mobile_phone_icon_alt": "Telefone celular",
+        "mobile_phone_number": "Número de telefone",
+        "privacy_policy": "Política de privacidade",
+        "save": "Salve ",
+        "terms_and_privacy_html": "Ao continuar, você aceita o %{privacy_href} e %{terms_href} do ShopPay.",
+        "terms_of_service": "Termos de serviço",
+        "title": "Lembre de mim"
+      },
+      "review": {
+        "blocks": {
+          "billing_address_title": "Faturamento",
+          "change_billing_address_link_label": "Alterar endereço de cobrança",
+          "change_contact_method_link_label": "Alterar informações de contato",
+          "change_link_label": "mudança",
+          "change_payment_method_link_label": "Mudar o metodo de pagamento",
+          "change_shipping_address_link_label": "Alterar endereço de entrega",
+          "change_shipping_method_link_label": "Alterar método de envio",
+          "contact_method_title": "Contato",
+          "pick_up_in_store_shipping_method_html": "Retirar na loja %%{location_name}",
+          "shipping_address_title": "Enviar para",
+          "shipping_method_title": "Método"
+        },
+        "checkout_as_guest": "Conclua a compra como visitante",
+        "review_title": "Rever pedido",
+        "title": "Verifica"
+      },
+      "shipping": {
+        "cheapest_rate_label": "Mais econômico",
+        "estimated_delivery_date": {
+          "one": "%{count} dia hábil",
+          "other": "%{count} dias úteis"
+        },
+        "estimated_delivery_date_range": "%{minimum} para %{maximum} dias úteis",
+        "estimated_delivery_time": "Data de Entrega Estimada: %{time}",
+        "estimated_delivery_time_range": "Data de Entrega Estimada: %{min_time}–%{max_time}",
+        "free_rate_label": "Livre",
+        "local_delivery": "Entrega local",
+        "no_pickup_location_notice": "Pelo menos um de seus produtos não está disponível para retirada",
+        "no_rates_contact_notice": "Contacte-nos para mais informações",
+        "no_rates_for_cart_or_destination_notice": "Não há métodos de envio disponíveis para seu carrinho ou endereço",
+        "no_rates_for_country_notice": "Nenhuma taxa de envio encontrada para este endereço.",
+        "one_time_purchase_shipping": "Remessa única",
+        "other_method": {
+          "one": "%{count} método diferente disponível por",
+          "other": "Outras %{count} métodos de envio disponíveis a partir de",
+          "zero": "Nenhum outro método de envio disponível"
+        },
+        "please_enter_your_shipping_information_notice": "Por favor insira suas informações de envio.",
+        "shipping_line_delivery_instructions": "Insira os dados necessários, como códigos de porta ou instruções de entrega.",
+        "shipping_line_delivery_phone": "Podemos usar esse número para ligar para você ou enviar uma mensagem sobre a entrega.",
+        "shipping_line_delivery_phone_label": "Número de telefone",
+        "shipping_line_phone": "Seu serviço de correio e encomendas pode usar esse número para entrar em contato com você.",
+        "shipping_line_phone_label": "Número de celular (obrigatório)",
+        "shipping_method_one_time_purchase_group_title": "Compra de uma só vez",
+        "shipping_method_subscription_group_title": "Inscrição",
+        "shipping_rate_discounted_amount": "Antes de: %{original_amount}. Agora: %{amount}",
+        "subscription_delivery_description": {
+          "first_n_order_free": {
+            "other": "primeiro %{count} pedidos gratuitos"
+          },
+          "first_order_different_shipping_price": "%{first_order_shipping_price} (%{per_delivery_price} por entrega), seguido de %{recurring_order_shipping_price}",
+          "first_order_shipping_price_included": "Primeiro pedido incluído, seguido por %{recurring_order_shipping_price}",
+          "free_for_first_n_order": {
+            "other": "Pela primeira vez %{count} ordens"
+          },
+          "initial_order_discounted": "Custo da primeira remessa %{discounted_shipping_cost}, mais tarde %{frequency_description}",
+          "multiple_subscriptions_shipping_price_label": "%{shipping_price} por entrega",
+          "prepaid_delivery_frequency": {
+            "one": "para %{count} Entrega"
+          },
+          "prepaid_initial_order_discounted": "Custo da primeira remessa %{discounted_shipping_price} %{prepaid_delivery_frequency}",
+          "prepaid_initial_order_discounted_with_per_delivery_price": "Custo da primeira remessa %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery})",
+          "prepaid_initial_order_discounted_with_per_delivery_price_and_renewal": "Custo da primeira remessa %{discounted_shipping_price} %{prepaid_delivery_frequency} (%{discounted_cost_per_delivery}), mais tarde %{shipping_price} %{billing_cycle}",
+          "prepaid_initial_order_discounted_with_renewal": "Custo da primeira remessa %{discounted_shipping_price} %{prepaid_delivery_frequency}, mais tarde %{shipping_price} %{billing_cycle}",
+          "prepaid_shipping_price_label": "%{shipping_price} por entrega x %{delivery_interval_count}",
+          "recurring_order_shipping_price": "seguido de %{recurring_order_shipping_price}",
+          "shipping_price_included": "Incluído",
+          "subscription_delivery_frequency": {
+            "day": {
+              "other": "cada %{count} dias"
+            },
+            "month": {
+              "other": "cada %{count} meses"
+            },
+            "week": {
+              "one": "cada semana",
+              "other": "cada %{count} semanas"
+            },
+            "year": {
+              "other": "cada %{count} anos"
+            }
+          }
+        },
+        "subscription_shipping": "Envio de assinatura",
+        "title": "Remessa",
+        "waiting_on_pickup_location_notice": "Obtendo filiais para retirar disponíveis ...",
+        "waiting_on_rate_notice": "Obtendo taxas de envio disponíveis ..."
+      },
+      "shipping_errors": {
+        "shipping_method": "Seu carrinho foi atualizado e a taxa de envio antiga não é mais válida. Selecione uma nova taxa.",
+        "shipping_method_not_available": "Seu carrinho foi atualizado e os itens que você adicionou não podem ser enviados para o seu endereço. Exclua os itens para concluir seu pedido.",
+        "shipping_method_not_available_generic": {
+          "one": "Este pedido não pode ser enviado para o endereço fornecido. Revise o endereço para garantir que todos os campos foram preenchidos corretamente e tente novamente.",
+          "other": "Alguns itens em seu carrinho não podem ser enviados para o endereço que você forneceu. Revise o endereço para garantir que todos os campos foram preenchidos corretamente e tente novamente."
+        },
+        "shipping_method_not_available_updated": {
+          "one": "O item que você adicionou não pode ser entregue em seu local. Exclua-o para concluir o pagamento ou entre em contato com a loja."
+        }
+      },
+      "shop_policies": {
+        "legal_notice": "Aviso Legal",
+        "privacy_policy": "Política de privacidade",
+        "refund_policy": "Politica de reembolso",
+        "shipping_policy": "Política de Envio",
+        "subscription_policy": "Política de assinatura",
+        "terms_of_sale": "Termos de venda",
+        "terms_of_service": "Termos de serviço"
+      },
+      "stock": {
+        "continue_shopping_button_label": "Continuar",
+        "go_back_to_cart_button_label": "De volta ao meu carrinho",
+        "items_unavailable_notice": "Alguns itens não estão disponíveis. O carrinho de compras foi atualizado.",
+        "page_title": "Problemas de estoque",
+        "price_column_header": "Preço",
+        "product_column_header": "produtos",
+        "quantity_column_header": "Quantidade",
+        "reduced_with_quantity_label": "Só ficam %{quantity_available}",
+        "removed_from_cart_notice": "Removido do carrinho",
+        "remove_from_cart_button_label": "Remover do carrinho",
+        "sold_out_label": "Exausta",
+        "status_column_header": "Estado",
+        "title": "Exausta"
+      },
+      "subscriptions": {
+        "recurring_total_intervals": {
+          "day": {
+            "other": "%{count} dias"
+          },
+          "month": {
+            "other": "%{count} meses"
+          },
+          "week": {
+            "other": "%{count} semanas"
+          },
+          "year": {
+            "other": "%{count} anos"
+          }
+        },
+        "recurring_totals": "%{total_price} cada %{interval}",
+        "recurring_totals_with_initial_order_shipping_discount": "Primeiro pagamento %{total_price_with_discount}, mais tarde %{recurring_total}",
+        "recurring_totals_with_initial_order_shipping_discount_with_policies": {
+          "first_cycles": {
+            "one": ", mais tarde %{count} pagamento de %{total_price}",
+            "other": ", mais tarde %{count} % de pagamentos{total_price} cada um"
+          }
+        },
+        "recurring_totals_with_policies": {
+          "first_cycles": {
+            "one": "Primeiro pagamento %{total_price}",
+            "other": "primeiro %{count} % de pagamentos{total_price} cada um"
+          },
+          "following_cycles": ", mais tarde %{total_price} cada %{interval}"
+        }
+      },
+      "thank_you": {
+        "attempted_delivery_description_html": "Foi feita uma tentativa de entrega do seu pedido sem sucesso. %{contact_us} para agendar outra entrega.",
+        "attempted_delivery_local_description_html": "Não foi possível entregar seu pedido. Para reagendar a entrega, %{contact_us}.",
+        "attempted_delivery_local_title": "A entrega não pôde ser recebida",
+        "attempted_delivery_title": "Foi feita uma tentativa de entregar seu pedido",
+        "cancelled_description": "Seu pedido foi cancelado %{date}. Entre em contato conosco se você tiver alguma dúvida.",
+        "cancelled_page_title": "Pedido cancelado",
+        "company_tracking_number": "Numero de rastreio %{company}:",
+        "confirmation_email_sent_text": "Um email de confirmação foi enviado para %{email}",
+        "confirmed": "Confirmado",
+        "confirmed_description": "Aceitamos seu pedido e estamos preparando-o. Retorne a esta página para receber atualizações sobre o status de sua remessa.",
+        "confirmed_title": "Seu pedido está confirmado",
+        "contact_information_title": "Informação de contato",
+        "contact_us_html": "¿Precisa de ajuda %%{contact_us}",
+        "contact_us_lowercase": "Entre em contato conosco",
+        "customer_information_hidden_fields_message": "Isso pode ajudá-lo a fazer login para ver todas as informações do cliente.",
+        "customer_information_title": "Informação ao Cliente",
+        "customer_validation_error": "Insira um e-mail ou número de pedido válido.",
+        "customer_validation_error_phone": "Insira um telefone ou número de pedido válido.",
+        "delivered_description_html": "A sua encomenda foi entregue na morada que indicou. Se você ainda não recebeu ou se tiver algum outro problema, %{contact_us}.",
+        "delivered_local_description_html": "¿Você não recebeu seu pedido %%{let_us_know}.",
+        "delivered_local_title": "Seu pedido foi entregue",
+        "delivered_title": "Seu pedido foi entregue",
+        "delivery_information_label": "Informação de entrega:",
+        "failed_contact_merchant": "Entre em contato com %{company} para combinar a entrega.",
+        "failed_contact_merchant_no_company": "Entre em contato para agendarmos a entrega.",
+        "failed_title": "Não foi possível entregar seu pedido",
+        "failure": "Não entregue",
+        "fulfillment": {
+          "description_label": "Descrição",
+          "fulfilled_table_title": "Itens nesta remessa",
+          "product_image_label": "Imagem do Produto",
+          "quantity_label": "Quantidade",
+          "unfulfilled_table_title": "Itens em preparação para envio"
+        },
+        "gift_card_confirmation_by_email": "Os cartões-presente são enviados por e-mail. Se você não recebeu o seu, tente enviá-lo novamente ou entre em contato conosco.",
+        "gift_card_confirmation_by_text": "Os cartões-presente são enviados por mensagem de texto. Se você não recebeu o seu, tente enviá-lo novamente ou entre em contato conosco.",
+        "gift_card_sent_confirmation": "Vales-presente enviados",
+        "gift_card_title": "Cartões de presente",
+        "in_transit": "No meu caminho",
+        "in_transit_description_days": "Você deve receber seu pedido no próximo %{number} dias.",
+        "in_transit_description_today": "Você deve receber seu pedido hoje.",
+        "in_transit_description_tomorrow": "Deverá receber a sua encomenda no prazo de um dia.",
+        "in_transit_title": "Seu pedido está a caminho",
+        "let_us_know": "nos informe",
+        "login": "Iniciar sessão",
+        "login_description": "Você pode encontrar o número do seu pedido na fatura que recebeu por e-mail.",
+        "login_not_customer_html": "¿Não %{name}? Pode %{link}",
+        "login_reorder_link_text": {
+          "one": "compre este produto também",
+          "other": "compre esses produtos também"
+        },
+        "login_title": "pode ajudá-lo a fazer login para ver todos os detalhes do pedido",
+        "marker": {
+          "current": "Local de envio atual",
+          "shipping": "Endereço para envio"
+        },
+        "non_shippable_title": "Seu pedido está completo",
+        "opt_in_message_html": "Suas informações foram salvas com sucesso em %{shopify_pay}",
+        "order_number_label": "Número de pedido",
+        "order_status_confirmed_order_local": "Estamos preparando seu pedido para entrega.",
+        "order_status_confirmed_order_with_email": "Você receberá um e-mail quando seu pedido estiver pronto.",
+        "order_status_confirmed_order_with_email_and_phone_payment": "Você efetuou um pagamento em seu pedido %{date}.",
+        "order_status_confirmed_order_with_email_payment": "Você efetuou um pagamento do seu pedido a %{date}.",
+        "order_status_confirmed_order_with_email_pick_up": "Você receberá um e-mail quando seu pedido estiver pronto para ser retirado.",
+        "order_status_confirmed_order_with_phone_payment": "Você efetuou um pagamento em seu pedido %{date}.",
+        "order_status_confirmed_order_with_phone_pick_up": "Você receberá uma mensagem de texto quando seu pedido estiver pronto para ser retirado.",
+        "order_status_updates_with_email": "Você receberá por e-mail atualizações sobre o envio e entrega de seu pedido.",
+        "order_status_updates_with_email_and_phone": "Você receberá atualizações sobre o envio e entrega de seu pedido por e-mail e mensagens de texto.",
+        "order_status_updates_with_missing": "Escolha como deseja receber atualizações de envio de seu pedido.",
+        "order_status_updates_with_phone": "Você receberá atualizações sobre o envio e entrega de seu pedido por mensagens de texto.",
+        "order_updates_description_html": "Uma confirmação foi enviada para %{customer_contact}",
+        "order_updates_description_missing": "Você não está recebendo atualizações de status da remessa.",
+        "order_updates_past_step_prefix": "Velocidade anterior:",
+        "order_updates_submit_subscription": "Mandar",
+        "order_updates_subscribe_to_email_notifications": "Receba atualizações sobre o status de sua remessa",
+        "order_updates_subscribe_to_email_or_phone_notifications": "Receba atualizações de remessas por e-mail ou mensagem de texto.",
+        "order_updates_subscribe_to_phone_notifications": "Receba atualizações de frete por mensagem de texto.",
+        "order_updates_title": "Atualizações de pedidos",
+        "order_updates_upcoming_step_prefix": "Próxima velocidade:",
+        "other_options": "Outras opções",
+        "out_for_delivery_description_html": "Seu pedido está a caminho e deve chegar hoje. Se não for entregue nos próximos dois dias, %{contact_us}.",
+        "out_for_delivery_local_description_html": "Seu pedido ainda não chegou.",
+        "out_for_delivery_local_title": "Seu pedido está em processo de entrega",
+        "page_title": "Obrigado %{display_name}!",
+        "page_title_no_name": "Obrigado!",
+        "payment_information_title": "Informação de pagamento",
+        "picked_up_description_html": "Seu pedido foi retirado em %{location_name} a %{date}.",
+        "picked_up_title": "Seu pedido foi retirado",
+        "pick_up_in_store_marker": {
+          "current": "Local de envio atual",
+          "shipping": "Lugar de retiro"
+        },
+        "print_link_label": "Imprimir",
+        "qr_code": {
+          "send_link_to_phone": "Ou envie um link para o seu telefone",
+          "subtitle": "Digitalize o código com a câmera do seu telefone para rastrear com o Shop.",
+          "title": "Acompanhe do seu telefone"
+        },
+        "ready_for_delivery_description": "Já preparamos seu pedido.",
+        "ready_for_delivery_title": "Seu pedido está pronto para entrega.",
+        "ready_for_pickup_description": "Seu pedido está pronto para ser retirado. Traga a confirmação do pedido quando vier buscá-lo.",
+        "ready_for_pickup_title": "Seu pedido está pronto para ser retirado",
+        "re-order": "Peça os mesmos itens novamente",
+        "resend_gift_cards": "Reenviar vales-presente",
+        "shipping_address_map_title": "O mapa do Google mostra a localização exata do endereço de entrega: %{address}",
+        "shipping_address_title": "Endereço para envio",
+        "shipping_information_title": "Informação de envio",
+        "shipping_method_title": "Método de envio",
+        "shopify_pay": {
+          "order_completed_html": "Pedido concluído com %{shopify_pay}"
+        },
+        "shop_phone_description": "Você receberá uma mensagem de texto com um link para o aplicativo Shop para ajudá-lo a rastrear seu pedido.",
+        "shop_qr_with_sms_upsell": {
+          "qr_code": {
+            "description": "A loja enviará informações de entrega em tempo real quando seu pedido for enviado.",
+            "title": "Digitalize com seu telefone"
+          },
+          "sms": {
+            "title": "Ou envie um link para o seu telefone"
+          }
+        },
+        "thank_you_confirmed_order_with_email": "Em breve, você receberá um e-mail de confirmação com o número do seu pedido.",
+        "thank_you_confirmed_order_with_email_and_phone_payment": "Você efetuou um pagamento em seu pedido %{date}.",
+        "thank_you_confirmed_order_with_email_payment": "Você efetuou um pagamento do seu pedido a %{date}.",
+        "thank_you_confirmed_order_with_email_pick_up": "Você receberá um e-mail quando seu pedido estiver pronto para ser retirado.",
+        "thank_you_confirmed_order_with_missing": "Entre em contato conosco por e-mail ou telefone para receber a confirmação do pedido.",
+        "thank_you_confirmed_order_with_phone_payment": "Você efetuou um pagamento em seu pedido %{date}.",
+        "thank_you_confirmed_order_with_phone_pick_up": "Você receberá uma mensagem de texto quando seu pedido estiver pronto para retirada.",
+        "thank_you_title": "Seu pedido está confirmado",
+        "thank_you_title_payment": "Seu pagamento foi confirmado",
+        "title": "Obrigado pela sua compra!",
+        "tracking_number": "Número de rastreamento:",
+        "track_shipment": "Rastrear remessa",
+        "unfulfilled_items_description": "No momento, estamos preparando esses itens para envio.",
+        "updated_time": "Atualizado % atrás{time_ago}"
+      },
+      "tips": {
+        "add_tip": "Adicionar dica",
+        "description": "Dê uma demonstração de apoio para a equipe %{shop_name}",
+        "message": "Muito obrigado",
+        "preset_label": "%{tip_percent}%",
+        "presets_description": "Selecione uma porcentagem de gorjeta",
+        "title": "Adicionar dica",
+        "update_tip": "Dica de atualização"
+      }
+    },
+    "checkpoint": {
+      "error": "A validação de captcha falhou",
+      "message": "Resolva o Captcha para continuar",
+      "submit_button_text": "Mandar"
+    },
+    "collections": {
+      "sorting": {
+        "az": "Alfabeticamente, AZ",
+        "best_selling": "Mais vendidos",
+        "date_ascending": "Data:antigo para recente",
+        "date_descending": "Data:recente para antigo",
+        "manual": "Caracteristicas",
+        "price_ascending": "Preço, do menor para o maior",
+        "price_descending": "Preço, alto para baixo",
+        "za": "Alfabeticamente, ZA"
+      }
+    },
+    "email_marketing": {
+      "open_tracking": {
+        "no_longer_track": {
+          "status_html": "<b>Não rastreamos mais e-mails abertos.</b>"
+        },
+        "opt_in": {
+          "opted_in_html": "<b>Você se inscreveu no monitoramento de e-mails abertos.</b>",
+          "opt_out_html": "Você pode<a style='text-decoration:underline;' href='%{link}'>Cancelar subscrição</a> abra o rastreamento de e-mail se você não quiser compartilhar essas informações.",
+          "preview_bar": "Você está visualizando o que os clientes verão quando se inscreverem no rastreamento de e-mail aberto."
+        },
+        "opt_out": {
+          "opted_out_html": "<b>Você cancelou a assinatura do monitoramento de e-mails abertos.</b>",
+          "opt_in_html": "<a style='text-decoration:underline;' href='%{link}'>Você aceita</a> Abra o rastreamento de e-mail.",
+          "preview_bar": "Você está visualizando o que os clientes verão quando cancelarem a assinatura do rastreamento de e-mail aberto."
+        },
+        "track": {
+          "status_html": "<b>O rastreamento de e-mail aberto é relatado.</b>"
+        },
+        "updated_policy": {
+          "opt_out_html": "Se você não deseja compartilhar essas informações, você pode<a style='text-decoration:underline;' href='%{link}'>Cancelar subscrição</a>.",
+          "status_html": "<b>O rastreamento de e-mail aberto é relatado.</b>",
+          "visibility": "Atualizamos nossa política e agora rastreamos e-mails abertos. As taxas de abertura serão relatadas anonimamente. Veremos apenas se você abriu um e-mail como parte da taxa total de abertura."
+        }
+      },
+      "subscribed": {
+        "confirmation": "Obrigado por se inscrever em nossa lista de discussão.",
+        "disclaimer": "Você pode cancelar sua inscrição a qualquer momento.",
+        "unsubscribe": "Retirar-se"
+      },
+      "unsubscribed": {
+        "confirmation": "Você cancelou a inscrição em nossa lista de distribuição.",
+        "disclaimer": "Não enviaremos mais notícias de marketing. Você pode se inscrever novamente a qualquer momento.",
+        "preview": "Você está revisando a visualização do que os clientes verão ao cancelar a assinatura."
+      }
+    },
+    "errors": {
+      "bad_domain": "contém um nome de domínio inválido",
+      "blank": "nao pode estar em branco",
+      "blocked_address": "Este local não é suportado.",
+      "contains_html_tags": "não pode conter tags HTML",
+      "contains_spaces": "começa ou termina com espaços.",
+      "credit_card_session_expired": "A autorização do cartão de crédito expirou. Insira suas informações de pagamento mais uma vez. Seu cartão não foi cobrado.",
+      "customer_already_used_once_per_customer_discount_notice": "Este desconto atingiu o limite de seu uso",
+      "discount_disabled": "Este desconto foi desativado",
+      "discount_expired": "Este desconto não é mais válido",
+      "discount_limit_reached": "Este desconto atingiu o limite de seu uso",
+      "discount_not_found": "Não foi possível encontrar um desconto válido que corresponda ao código inserido",
+      "email_domain_invalid": "o provedor não é suportado",
+      "empty": "não pode estar vazio",
+      "expired": "O cartão de crédito expirou",
+      "full_name_required": "Insira um nome e sobrenome",
+      "gift_card_already_applied": "O código já foi aplicado ao seu pedido",
+      "gift_card_currency_mismatch": "%{gift_card_currency} cartões-presente não podem ser aplicados a % de pedidos{checkout_currency}",
+      "gift_card_depleted": "Não há fundos disponíveis neste cartão-presente",
+      "gift_card_disabled": "O cartão-presente está desativado",
+      "gift_card_expired": "O cartão-presente expirou",
+      "invalid": "não é válido",
+      "invalid_email": "Deve ser um endereço de e-mail válido",
+      "invalid_expiry_year": "não é um ano de expiração válido",
+      "invalid_for_country": "não é válido para %{country}",
+      "invalid_for_country_and_province": "não é válido para %{province} e %{country}",
+      "invalid_province_in_country": "não é uma província válida em %{country}",
+      "invalid_region_in_country": "não é uma região válida em %{country}",
+      "invalid_state_in_country": "não é um estado válido em %{country}",
+      "less_than_or_equal_to": "deve ser menor ou igual a %{count}",
+      "not_supported": "não é compatível",
+      "reset_password_html": "Este endereço de e-mail já foi associado a uma conta. Se a conta for sua, você pode <a href=\"/account/login#recover\">redefina sua senha aqui</a>",
+      "too_long": "é muito longo (o máximo é %{count} personagens)",
+      "too_short": "é muito curto (deve conter no mínimo %{count} personagens)",
+      "verify_email": "Enviamos um e-mail para %{customer_email} clique no link incluído para verificar seu endereço de e-mail."
+    },
+    "feed": {
+      "more": "Mais"
+    },
+    "filters": {
+      "availability": {
+        "value": {
+          "in_stock": "Em existência",
+          "out_of_stock": "Exausta"
+        }
+      }
+    },
+    "links": {
+      "learn_more": "ler mais",
+      "powered_by_shopify": "Tecnologia Shopify"
+    },
+    "notices": {
+      "address": {
+        "created": "Endereço criado com sucesso",
+        "deleted": "Endereço removido com sucesso.",
+        "error_creating": "Falha ao criar endereço.",
+        "error_deleting": "Falha ao excluir o endereço.",
+        "error_updating": "Falha ao atualizar o endereço."
+      },
+      "cart": {
+        "all_items_in_cart": "Seu carrinho contém: %{count} %{name}.",
+        "changed": "O carrinho foi modificado",
+        "empty_update": "Não é possível atualizar um carrinho vazio",
+        "generic_error": "Erro no carrinho",
+        "items_changed": "Um ou mais itens foram alterados.",
+        "link_expired": "O link expirou",
+        "link_no_longer_exists": "O link não existe mais.",
+        "only_n_items_available": "Você só pode adicionar %{count} %{name} No carrinho.",
+        "product_sold_out": "O artigo '%{name}' já está esgotado.",
+        "selling_plan_not_applicable": "Não é possível aplicar o plano de vendas à variante",
+        "selling_plan_not_available_for_company_locations": "As compras únicas são suportadas apenas para pedidos comerciais.",
+        "shipping_address_invalid": "Ocorreu um problema ao calcular suas taxas de envio. Continue com a finalização da compra para selecionar uma taxa de envio antes de concluir seu pedido.",
+        "stock_problems_html": "Um ou mais itens não estão mais disponíveis. Atualizamos seu<a href='%{link}'>carrinho</a>.",
+        "too_many_items_in_cart": "Você não pode adicionar mais %{name} No carrinho.",
+        "too_many_line_items_error": "O carrinho não pode conter mais de %{max} artigos.",
+        "variant_not_found": "Variante não encontrada",
+        "variant_requires_selling_plan": "A variante só pode ser adquirida com um plano de vendas."
+      },
+      "customer": {
+        "denylisted_reset_password": "Sua conta não pode ser acessada porque a senha atual não é segura. Você receberá um e-mail para atualizar sua senha.",
+        "invalid_credentials": "Senha ou email incorretos.",
+        "no_account_found": "Nenhuma conta com este endereço de e-mail foi encontrada.",
+        "password_reset_error": "Falha ao redefinir a senha"
+      },
+      "order": {
+        "cancel_reason": {
+          "customer": "O cliente alterou/cancelou o pedido",
+          "declined": "Pagamento Recusado",
+          "fraud": "Pedido fraudulento",
+          "inventory": "Itens não disponíveis",
+          "other": "De outros"
+        },
+        "cash_on_delivery": "Pagamento contra entrega",
+        "financial_status": {
+          "authorized": "Autorizado",
+          "expired": "Derrotado",
+          "paid": "Pago",
+          "partially_paid": "Parcialmente pago",
+          "partially_refunded": "Parcialmente ressarcido",
+          "pending": "Pendente",
+          "refunded": "Devolveu",
+          "unpaid": "Não pago",
+          "voided": "Cancelado"
+        },
+        "fulfillment_status": {
+          "complete": "Completar",
+          "fulfilled": "Concluído",
+          "partial": "Parcial",
+          "restocked": "Substituição",
+          "unfulfilled": "Não realizado"
+        },
+        "not_available": "Este pedido não está disponível.",
+        "transaction_status": {
+          "error": "Erro",
+          "failure": "Falha",
+          "pending": "Pendente",
+          "success": "Sucesso"
+        }
+      },
+      "tags": {
+        "add_articles": "Refinar a pesquisa para artigos que também tenham a tag %{tag}",
+        "add_products": "Refinar a seleção para produtos que correspondam à tag %{tag}",
+        "remove_articles": "Expandir a pesquisa para artigos que não estão marcados com %{tag}",
+        "remove_products": "Excluir % de tag{tag}"
+      }
+    },
+    "page_titles": {
+      "account": "Conta",
+      "blog_or_article_with_error": "Erro: %{title}",
+      "challenge": "Desafio",
+      "checkpoint": "Check Point",
+      "collections": "Coleções",
+      "create_account": "Criar uma conta",
+      "order": "Ordem%{name}",
+      "products": "produtos",
+      "reset_account": "Reiniciar conta",
+      "search_results": {
+        "one": "Procurar: %{count} resultado encontrado para \"%{terms}\"",
+        "other": "Procurar: %{count} resultados encontrados para \"%{terms}\""
+      },
+      "shopping_cart": "Seu carrinho"
+    },
+    "pagination": {
+      "next": "Segue",
+      "previous": "Anterior"
+    },
+    "search": {
+      "sorting": {
+        "price_ascending": "Preço, do menor para o maior",
+        "price_descending": "Preço, alto para baixo",
+        "relevance": "Relevância"
+      }
+    },
+    "sentence": {
+      "last_word_connector": ", Y",
+      "two_words_connector": "Y",
+      "words_connector": ","
+    },
+    "store_availability": {
+      "pick_up_time": {
+        "five_or_more_days": "Normalmente pronto em 5 dias ou mais",
+        "four_hours": "Normalmente pronto em 4 horas",
+        "immediately": "Pronto para retirar agora",
+        "next_day": "Pronto para retirar no dia seguinte",
+        "one_hour": "Normalmente pronto em 1 hora",
+        "twenty_four_hours": "Normalmente pronto em 24 horas",
+        "two_hours": "Normalmente pronto em 2 horas",
+        "two_to_four_days": "Normalmente pronto em 2 a 4 dias",
+        "two_to_four_hours": "Normalmente pronto em 4 horas",
+        "zero_to_two_hours": "Normalmente pronto em 2 horas"
+      }
+    }
+  },
+  "blog": {
+    "article": {
+      "read_more": "Leia mais"
+    }
+  },
+  "store_availability": {
+    "general": {
+      "view_store_info": "Ver informações da loja",
+      "check_other_stores": "Consulte disponibilidade em outras lojas",
+      "pick_up_available": "Retirada disponível",
+      "pick_up_currently_unavailable": "Coleta atualmente disponível",
+      "pick_up_available_at_html": "Retirada disponível em <strong>{{ location_name }}</strong>",
+      "pick_up_unavailable_at_html": "Retirada atualmente disponível em <strong>{{ location_name }}</strong>",
+      "confirm_address": "Entre em contato com a loja para confirmar o endereço"
+    }
+  }
+}

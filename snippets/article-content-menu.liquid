@@ -1,0 +1,150 @@
+<div class="article-content-menu">
+    <details class="article-content-menu__details" open>
+        <summary>Tabla de contenidos {% render 'icon-plus' %}{% render 'icon-minus' %}</summary>
+        <div class="article-content-menu__details-content"></div>
+    </details>
+</div>
+
+<style>
+  .article-content-menu__details summary .icon {
+    cursor: pointer;
+}
+  a.article-content-menu__details-content__link.link--text:hover:after {
+    transform: scaleX(1);
+}
+
+a.article-content-menu__details-content__link.link--text:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: 0% 0%;
+    width: 100%;
+    height: 0.1rem;
+    background: currentColor;
+    transition: transform 300ms ease;
+}
+  a.article-content-menu__details-content__link.link--text {
+    position: relative;
+    display: inline-block;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    color: rgb(var(--color-foreground));
+}
+ body, html{
+  scroll-behavior:smooth;
+ }
+  body.template-article, .global-wrapper{
+    overflow:initial !important;
+  } 
+  body.top0 .article-content-menu{
+    opacity:1
+  }
+  .col-md-4{
+     position: sticky;
+    top:240px;
+  }
+    .article-content-menu{
+       
+        width: 300px;
+        flex-shrink: 0;
+        top: calc(8.5rem + 100px);
+        border: 1px solid #999999;
+        padding: 15px;
+      opacity:0;
+      transition:opacity 300ms ease;
+    }
+
+    .article-content-menu__details summary{
+        font-size: 2.5rem;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .article-content-menu__details summary .icon{
+        width: 12px;
+    }
+
+    .icon-minus{
+        display: none;
+    }
+
+    .article-content-menu__details[open] .icon-plus{
+        display: none;
+    }
+
+    .article-content-menu__details[open] .icon-minus{
+        display: block;
+    }
+
+    .article-content-menu__details-content{
+        padding: 15px 0;
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        flex-direction: column;
+    }
+
+    .article-content-menu__details-content__link{
+        margin: 10px 0;
+        cursor: pointer;
+        font-size: 1.5rem;
+        margin-right: auto;
+        color: #333;
+    }
+
+
+    @media (max-width: 991px){
+         .col-md-4{
+     position: initial !important;
+               padding-bottom: 20px; 
+  }
+         .article-content-menu{
+        width: 100%;
+    }
+
+</style>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const blogContentWrapper = document.querySelector('.article-content-menu__details-content')
+        const blogHeadingItems = document.querySelectorAll('.article-template__content h1, .article-template__content h2')
+        
+        blogHeadingItems.forEach((blogHeading, index) => {
+            // Add id to heading
+            const blogHeadingId = blogHeading.querySelector("span") ? blogHeading.querySelector("span").innerHTML.replace("&nbsp;", "").replaceAll(":", "").replaceAll(" ", "") : blogHeading.innerHTML.replace("&nbsp;", "").replaceAll(":", "").replaceAll(" ", "")
+            blogHeading.setAttribute("id", blogHeadingId)
+
+            // Create href tag
+            let menuItem = document.createElement("a")
+            menuItem.href = "#" + blogHeadingId
+            menuItem.classList.add("article-content-menu__details-content__link")
+            menuItem.classList.add("link--text")
+
+            // Set the bullet point instead of the number
+            menuItem.innerHTML = "• " + (blogHeading.querySelector("span") ? blogHeading.querySelector("span").innerHTML.replace("&nbsp;", "").replaceAll(":", "") : blogHeading.innerHTML.replace("&nbsp;", "").replaceAll(":", ""))
+
+            // Add item to menu
+            blogContentWrapper.appendChild(menuItem)
+        })
+
+    });
+
+    var scrollPosition = window.scrollY;
+
+    window.addEventListener('scroll', function () {
+        scrollPosition = window.scrollY;
+
+        if (scrollPosition >= 40) {
+            document.body.classList.add('top0');
+        } else {
+            document.body.classList.remove('top0');
+            var prevScrollpos = window.pageYOffset;
+
+        }
+    });
+</script>

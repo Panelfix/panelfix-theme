@@ -1,0 +1,87 @@
+{% unless template == 'index' or template == 'cart' or template == 'list-collections' or template == '404' %}
+  <nav class="breadcrumbs" aria-label="breadcrumbs">
+    <ol class="breadcrumb">
+      <li>
+        <a href="/" title="Panel Sandwich">Panel Sandwich</a>
+      </li>
+
+      {% case template %}
+        {% when 'product' %}
+          {% if product.collections.size > 0 %}
+            {% assign collection = product.collections.first %}
+            <li>
+              <a href="{{ collection.url }}">{{ collection.title }}</a>
+            </li>
+          {% endif %}
+          <li aria-current="page">
+            {{ product.title }}
+          </li>
+
+        {% when 'collection' %}
+          <li aria-current="page">
+            {{ collection.title }}
+          </li>
+
+        {% when 'blog' %}
+          <li>
+            <a href="{{ blog.url }}">{{ blog.title }}</a>
+          </li>
+          {% if article %}
+            {% if article.title != empty %}
+              <li>
+                <a href="{{ blog.url }}">{{ blog.title }}</a>
+              </li>
+            {% endif %}
+            <li aria-current="page">
+              {{ article.title }}
+            </li>
+          {% endif %}
+
+        {% when 'article' %}
+          {% if blog %}
+            <li>
+              <a href="{{ blog.url }}">{{ blog.title }}</a>
+            </li>
+          {% endif %}
+          <li aria-current="page">
+            {{ article.title }}
+          </li>
+
+        {% else %}
+          <li aria-current="page">
+            {{ page_title }}
+          </li>
+      {% endcase %}
+    </ol>
+  </nav>
+{% endunless %}
+<style>
+  .breadcrumb {
+    background-color: transparent;
+  }
+
+  .breadcrumb li {
+    color: #000000; /* Color de texto en negro */
+  }
+
+  .breadcrumb a {
+    color: #000000; /* Color de enlaces en negro */
+    text-decoration: none; /* Quitar subrayado de los enlaces */
+  }
+
+  .breadcrumb a:hover {
+    text-decoration: underline; /* Subrayar enlaces al pasar el cursor por encima */
+  }
+
+  {% if template == 'collection' or template == 'article' %}
+  .breadcrumb li,
+  .breadcrumb a {
+    color: #FFFFFF; /* Color de texto en blanco */
+  }
+  {% endif %}
+  {% if template == 'product'  or template == 'blog'%}
+  .breadcrumbs {
+    text-align: center; /* Alinear los breadcrumbs al centro */
+  }
+  {% endif %}
+</style>
